@@ -9,7 +9,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="citation-hallucination-stop",
-    version="1.0.0",
+    version="1.0.1",
     author="Citation Hallucination Stop Team",
     author_email="citation.hallucination.stop@example.com",
     description="A Python library for filtering academic references to match only in-text citations",
