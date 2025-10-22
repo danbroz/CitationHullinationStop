@@ -13,7 +13,7 @@ from .utils import (
 )
 
 
-class CitationHullinationStop:
+class CitationHallucinationStop:
     """
     Main class for cleaning academic references to match only cited sources.
     """

@@ -1,5 +1,5 @@
 """
-Setup script for Citation Hullination Stop library.
+Setup script for Citation Hallucination Stop library.
 """
 
 from setuptools import setup, find_packages
@@ -8,14 +8,14 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
-    name="citation-hullination-stop",
+    name="citation-hallucination-stop",
     version="1.0.0",
-    author="Citation Hullination Stop Team",
-    author_email="citation.hullination.stop@example.com",
+    author="Citation Hallucination Stop Team",
+    author_email="citation.hallucination.stop@example.com",
     description="A Python library for filtering academic references to match only in-text citations",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/example/citation-hullination-stop",
+    url="https://github.com/example/citation-hallucination-stop",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -43,7 +43,7 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "citation-hullination-stop=citation_hullination_stop.cli:main",
+            "citation-hallucination-stop=citation_hallucination_stop.cli:main",
         ],
     },
 )

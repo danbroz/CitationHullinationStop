@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Example script demonstrating how to use the Citation Hullination Stop library
+Example script demonstrating how to use the Citation Hallucination Stop library
 to clean academic documents and remove non-cited references.
 """
 
@@ -8,10 +8,10 @@ import os
 import sys
 from pathlib import Path
 
-# Add the parent directory to the path so we can import citation_hullination_stop
+# Add the parent directory to the path so we can import citation_hallucination_stop
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from citation_hullination_stop import CitationHullinationStop
+from citation_hallucination_stop import CitationHallucinationStop
 
 
 def clean_single_document(filepath: str) -> None:
@@ -40,7 +40,7 @@ def clean_single_document(filepath: str) -> None:
                     if line.strip() and line.startswith(('1.', '2.', '3.'))]
         
         # Clean references
-        cleaner = CitationHullinationStop()
+        cleaner = CitationHallucinationStop()
         result = cleaner.clean_references(content, ref_lines)
         
         # Display statistics
@@ -111,7 +111,7 @@ def batch_clean_documents(directory: str) -> None:
                 continue
             
             # Clean references
-            cleaner = CitationHullinationStop()
+            cleaner = CitationHallucinationStop()
             result = cleaner.clean_references(content, ref_lines)
             
             # Update totals
@@ -144,9 +144,9 @@ def batch_clean_documents(directory: str) -> None:
 
 def demonstrate_basic_usage():
     """
-    Demonstrate basic usage of the Citation Hullination Stop library.
+    Demonstrate basic usage of the Citation Hallucination Stop library.
     """
-    print("=== Citation Hullination Stop Library Demo ===\n")
+    print("=== Citation Hallucination Stop Library Demo ===\n")
     
     # Sample text with citations
     sample_text = """
@@ -177,7 +177,7 @@ def demonstrate_basic_usage():
         print(f"{i}. {ref}")
     
     # Clean the references
-    cleaner = CitationHullinationStop()
+    cleaner = CitationHallucinationStop()
     result = cleaner.clean_references(sample_text, sample_references)
     
     print(f"\n=== Cleaning Results ===")
@@ -205,7 +205,7 @@ def main():
     """Main function to run examples."""
     import argparse
     
-    parser = argparse.ArgumentParser(description='Citation Hullination Stop Examples')
+    parser = argparse.ArgumentParser(description='Citation Hallucination Stop Examples')
     parser.add_argument('--demo', action='store_true', help='Run basic demo')
     parser.add_argument('--file', type=str, help='Clean a single file')
     parser.add_argument('--directory', type=str, help='Clean all files in directory')
@@ -219,7 +219,7 @@ def main():
     elif args.directory:
         batch_clean_documents(args.directory)
     else:
-        print("Citation Hullination Stop Library Examples")
+        print("Citation Hallucination Stop Library Examples")
         print("Usage:")
         print("  python clean_document.py --demo                    # Run basic demo")
         print("  python clean_document.py --file document.md       # Clean single file")

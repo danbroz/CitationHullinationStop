@@ -1,4 +1,4 @@
-# Citation Hullination Stop Library
+# Citation Hallucination Stop Library
 
 A Python library for filtering academic references to match only in-text citations, eliminating hallucinated or non-cited references.
 
@@ -28,10 +28,10 @@ pip install -e .
 ## Quick Start
 
 ```python
-from citation_hullination_stop import CitationHullinationStop
+from citation_hallucination_stop import CitationHallucinationStop
 
 # Initialize the cleaner
-cleaner = CitationHullinationStop()
+cleaner = CitationHallucinationStop()
 
 # Your text content with citations
 text_content = """
@@ -66,7 +66,7 @@ print(f"References reduced: {stats['reduction_percentage']}%")
 
 ## API Reference
 
-### CitationHullinationStop Class
+### CitationHallucinationStop Class
 
 #### `__init__(strict_mode=True)`
 Initialize the citation cleaner.
@@ -121,9 +121,9 @@ Get list of citations that couldn't be matched to references.
 ### Basic Usage
 
 ```python
-from citation_hullination_stop import CitationHullinationStop
+from citation_hallucination_stop import CitationHallucinationStop
 
-cleaner = CitationHullinationStop()
+cleaner = CitationHallucinationStop()
 result = cleaner.clean_references(text, references)
 ```
 
@@ -131,9 +131,9 @@ result = cleaner.clean_references(text, references)
 
 ```python
 import os
-from citation_hullination_stop import CitationHullinationStop
+from citation_hallucination_stop import CitationHallucinationStop
 
-cleaner = CitationHullinationStop()
+cleaner = CitationHallucinationStop()
 
 # Process multiple files
 for filename in os.listdir('documents/'):
@@ -163,7 +163,7 @@ for filename in os.listdir('documents/'):
 
 ```python
 # Use non-strict mode to include references with formatting issues
-cleaner = CitationHullinationStop(strict_mode=False)
+cleaner = CitationHallucinationStop(strict_mode=False)
 
 # Get detailed statistics
 result = cleaner.clean_references(text, references)

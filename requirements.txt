@@ -1,4 +1,4 @@
-# Citation Hullination Stop Library Requirements
+# Citation Hallucination Stop Library Requirements
 # No external dependencies required - uses only Python standard library
 
 # Development dependencies (optional)

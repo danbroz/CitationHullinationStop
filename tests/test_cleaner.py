@@ -6,19 +6,19 @@ import unittest
 import sys
 from pathlib import Path
 
-# Add the parent directory to the path so we can import citation_hullination_stop
+# Add the parent directory to the path so we can import citation_hallucination_stop
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from citation_hullination_stop import CitationHullinationStop
-from citation_hullination_stop.utils import normalize_token, validate_apa_author, extract_citation_parts
+from citation_hallucination_stop import CitationHallucinationStop
+from citation_hallucination_stop.utils import normalize_token, validate_apa_author, extract_citation_parts
 
 
-class TestCitationHullinationStop(unittest.TestCase):
-    """Test cases for CitationHullinationStop class."""
+class TestCitationHallucinationStop(unittest.TestCase):
+    """Test cases for CitationHallucinationStop class."""
     
     def setUp(self):
         """Set up test fixtures."""
-        self.cleaner = CitationHullinationStop()
+        self.cleaner = CitationHallucinationStop()
         
         self.sample_text = """
         This is a sample text with citations (Smith, 2021; Johnson et al., 2020).
@@ -169,7 +169,7 @@ class TestEdgeCases(unittest.TestCase):
     
     def setUp(self):
         """Set up test fixtures."""
-        self.cleaner = CitationHullinationStop()
+        self.cleaner = CitationHallucinationStop()
     
     def test_empty_text(self):
         """Test with empty text."""
@@ -209,10 +209,10 @@ class TestEdgeCases(unittest.TestCase):
     def test_strict_mode(self):
         """Test strict mode functionality."""
         # Test with strict mode (default)
-        strict_cleaner = CitationHullinationStop(strict_mode=True)
+        strict_cleaner = CitationHallucinationStop(strict_mode=True)
         
         # Test with non-strict mode
-        non_strict_cleaner = CitationHullinationStop(strict_mode=False)
+        non_strict_cleaner = CitationHallucinationStop(strict_mode=False)
         
         text = "(Smith, 2021)"
         references = [
